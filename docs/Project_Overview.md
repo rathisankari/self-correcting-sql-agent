@@ -52,14 +52,6 @@ of attempts.
 | Database | SQLite | Zero-setup, file-based, reproducible for any evaluator |
 | SDK | `google-genai` (official Google GenAI Python SDK) | Current recommended library for the Gemini Developer API |
 
-## Deliverables (per assignment Section 2)
-
-- [x] GitHub repository with incremental commit history
-- [x] README with problem statement, architecture, setup, sample input/output
-- [ ] 3-5 minute demo video
-- [x] One-page architecture diagram
-- [ ] Live viva-voce
-
 ## Repository Structure
 
 ```
